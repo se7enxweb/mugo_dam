@@ -1,7 +1,7 @@
 {
   "name": "mugoweb/mugo_dam",
-  "description": "eZ Publish extension containing the DAM client.",
-  "type": "ezpublish-legacy-extension",
+  "description": "eZ Publish extension containing the DAM client. Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+  "type": "exponential-extension",
   "license": "GPL-2.0-only",
   "authors": [
     {
@@ -13,6 +13,7 @@
     "ezsystems/ezpublish-legacy-installer": "*"
   },
   "extra": {
+    "exponential": { "status": "community" },
     "ezpublish-legacy-extension-name": "mugo_dam"
   }
 }
